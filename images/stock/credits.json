@@ -1,0 +1,26 @@
+{
+ "roller-blue": {
+  "alt": "Paint roller and blue paint on a white wall",
+  "source": "https://unsplash.com/photos/Cl-OpYWFFm0",
+  "licence": "Unsplash",
+  "stock": true
+ },
+ "brush-white": {
+  "alt": "Paintbrush on white boards",
+  "source": "https://unsplash.com/photos/DzPDs5UdnOw",
+  "licence": "Unsplash",
+  "stock": true
+ },
+ "carpenter-hands": {
+  "alt": "Carpenter marking a board",
+  "source": "https://unsplash.com/photos/lQIUbkn6jj4",
+  "licence": "Unsplash",
+  "stock": true
+ },
+ "roller-tray": {
+  "alt": "Roller in a tray of white paint",
+  "source": "https://unsplash.com/photos/jo4CWjIw4Wc",
+  "licence": "Unsplash",
+  "stock": true
+ }
+}

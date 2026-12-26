@@ -1,0 +1,11 @@
+{
+  "name": "client-site",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "css": "tailwindcss -i src/input.css -o assets/css/styles.css --minify",
+    "pages": "node src/site.mjs",
+    "build": "npm run pages && npm run css"
+  },
+  "devDependencies": { "tailwindcss": "^3.4.17" }
+}
